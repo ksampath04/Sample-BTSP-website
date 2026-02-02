@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Caveat:wght@400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Encode+Sans:wght@100..900&family=Fira+Code:wght@300..700&family=Fuggles&family=Gabarito:wght@400..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Kurale&family=Lugrasimo&family=Margarine&family=Marko+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mooli&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+RO:wght@100..400&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+.body{
+    scroll-behavior: smooth;
+    margin-right: 0px;
+}
+.nav-logo{
+    height: 60px;
+}
+.mass-body{
+    background-image: url(https://res.cloudinary.com/nihars3/image/upload/v1696232927/photo-1619429858348-2d5ad1547e6c_nnvynb.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    height: auto;
+}
+.nav-anchor{
+    color: white;
+    padding-right: 6px;
+    padding-left: 8px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size:17px ;
+}
+.nav-anchor:hover{
+    color: rgb(32, 182, 35);
+    transform: scale(1.07);
+}
+.anchor{
+    margin-left: auto;
+}
+.body-section{
+    height: 85vh;
+}   
+.box-left{
+    text-align: center; 
+  font-family: "Instrument Sans", sans-serif;
+  padding-top: 40px;
+
+}
+.home-h1{
+    letter-spacing: 2px;
+    padding-left:200px ;
+}
+.home-p{
+      font-family: "Gabarito", sans-serif;
+      font-size: 20px;
+      padding-left: 250px;
+}
+.home-img{
+    height: 350px;
+    padding-left: 20px;
+    margin-top: 40px;
+}
+.about-us{
+    color: white;
+    text-align: center;
+    padding-left: 190px;
+    padding-right: 190px;
+}
+.about-h{
+   font-family: "DM Sans", sans-serif; 
+   font-size: 40px;
+}
+.about-p{
+     font-family: "Montserrat", sans-serif;
+     font-size: 20px;
+     font-style: italic;
+}
+.course-card{
+    color: white;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    padding: 20px;
+    min-height: 800px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.course-card-img{
+   max-width: 100%;
+   height: auto;
+}
+.course-card-title{
+    font-family: 'DM Sans', sans-serif;
+    font-size: 25px;
+    padding-top: 20px;
+    text-align: center;
+   
+}
+.course-card-p{
+   text-align: center;
+   font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    max-width: 600px;
+}
+.course-card:hover{
+     border: 2px solid green;
+    transform: scale(1.05);
+    transition: all 0.3s; 
+}
+.pandaga-p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+}
+.pandaga-p:hover {
+    color: rgb(40, 214, 40) !important;
+}
+.course-logo{
+    height: 40px;
+    padding-right: 10px;
+}
+.social-icon{
+    height: 50px;
+    padding-right: 20px;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    /* Adjust your styles for mobile devices here */
+    .nav-logo {
+        height: 80px;
+        padding-left: 10px;
+    }
+
+    .nav-anchor {
+        padding-right: 10px !important;
+        font-size: 14px;
+    }
+
+    .home-h1 {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .home-p {
+        font-size: 16px;
+        text-align: center;
+    }
+    .home-img{
+       justify-content: center;
+    }
+
+    .body-section {
+        padding-top: 50px;
+    }
+
+    .about-us {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .about-h1 {
+        font-size: 40px;
+    }
+
+    .about-title {
+        font-size: 24px;
+    }
+
+    .course-card-title {
+        font-size: 20px;
+    }
+
+    .about-p {
+        font-size: 20px;
+    }
+
+    .course-card-p {
+        font-size: 16px;
+        max-width: 100%;
+    }
+
+    .course-card {
+        min-height: auto;
+        padding: 10px;
+    }
+    .body-section {
+        height: auto;
+
+    }
+    .box-left{
+        padding-left: 0px !important;
+        padding: 20px !important;
+    }
+}
